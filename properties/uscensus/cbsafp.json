@@ -3,5 +3,8 @@
     "name": "cbsafp",
     "prefix": "uscensus",
     "description": "The five-digit code of a core based statistical area, a metropolitan or micropolitan statistical area as the Office of Management and Budget delineates it.",
-    "type": "string"
+    "type": "string",
+    "patterns": {
+        "value": "^[0-9]{5}$"
+    }
 }

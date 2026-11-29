@@ -3,5 +3,19 @@
     "name": "sources",
     "prefix": "mailwoman",
     "description": "The source of each property a record takes from outside Who's On First: a list of objects with the property's name, a citation and an optional URL.",
-    "type": "list"
+    "type": "list",
+    "items": {
+        "type": "dictionary",
+        "properties": {
+            "property": {
+                "type": "string"
+            },
+            "citation": {
+                "type": "string"
+            },
+            "url": {
+                "type": "string"
+            }
+        }
+    }
 }
