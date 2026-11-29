@@ -1,7 +1,7 @@
 {
-  "id": 1779776691,
-  "name": "dem",
-  "prefix": "gn",
-  "description": "",
-  "type": ""
+    "id": 1779776691,
+    "name": "dem",
+    "prefix": "gn",
+    "description": "The elevation of the place in meters, from the digital elevation model GeoNames uses (SRTM3 or GTOPO30).",
+    "type": "integer"
 }

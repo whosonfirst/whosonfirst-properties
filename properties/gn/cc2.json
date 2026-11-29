@@ -1,7 +1,7 @@
 {
-  "id": 1779776679,
-  "name": "cc2",
-  "prefix": "gn",
-  "description": "",
-  "type": ""
+    "id": 1779776679,
+    "name": "cc2",
+    "prefix": "gn",
+    "description": "Alternate country codes for the place, as comma-separated ISO 3166-1 alpha-2 codes.",
+    "type": "string"
 }

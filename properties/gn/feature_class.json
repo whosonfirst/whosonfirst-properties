@@ -1,7 +1,7 @@
 {
-  "id": 1779776671,
-  "name": "feature_class",
-  "prefix": "gn",
-  "description": "",
-  "type": ""
+    "id": 1779776671,
+    "name": "feature_class",
+    "prefix": "gn",
+    "description": "The one-letter GeoNames feature class of the place: A for an administrative division, P for a populated place, and so on.",
+    "type": "string"
 }

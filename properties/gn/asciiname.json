@@ -1,7 +1,7 @@
 {
-  "id": 1779776687,
-  "name": "asciiname",
-  "prefix": "gn",
-  "description": "",
-  "type": ""
+    "id": 1779776687,
+    "name": "asciiname",
+    "prefix": "gn",
+    "description": "The GeoNames name of the place in plain ASCII characters.",
+    "type": "string"
 }

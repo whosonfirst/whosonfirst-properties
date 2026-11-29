@@ -1,7 +1,7 @@
 {
-  "id": 1779776675,
-  "name": "modification_date",
-  "prefix": "gn",
-  "description": "",
-  "type": ""
+    "id": 1779776675,
+    "name": "modification_date",
+    "prefix": "gn",
+    "description": "The date GeoNames last changed the row, as yyyy-mm-dd.",
+    "type": "string"
 }
