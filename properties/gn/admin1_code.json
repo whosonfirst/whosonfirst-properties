@@ -1,7 +1,7 @@
 {
-  "id": 1779776681,
-  "name": "admin1_code",
-  "prefix": "gn",
-  "description": "",
-  "type": ""
+    "id": 1779776681,
+    "name": "admin1_code",
+    "prefix": "gn",
+    "description": "The code of the first-level administrative division GeoNames files the place under. GeoNames lists each code's name in its admin1CodesASCII.txt file.",
+    "type": "string"
 }

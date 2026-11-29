@@ -1,7 +1,7 @@
 {
-  "id": 1779776677,
-  "name": "country_code",
-  "prefix": "gn",
-  "description": "",
-  "type": ""
+    "id": 1779776677,
+    "name": "country_code",
+    "prefix": "gn",
+    "description": "The ISO 3166-1 alpha-2 code of the country GeoNames files the place under.",
+    "type": "string"
 }

@@ -1,7 +1,7 @@
 {
-  "id": 1779776689,
-  "name": "timezone",
-  "prefix": "gn",
-  "description": "",
-  "type": ""
+    "id": 1779776689,
+    "name": "timezone",
+    "prefix": "gn",
+    "description": "The IANA time zone identifier GeoNames states for the place.",
+    "type": "string"
 }

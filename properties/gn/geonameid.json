@@ -1,7 +1,7 @@
 {
-  "id": 1779776673,
-  "name": "geonameid",
-  "prefix": "gn",
-  "description": "",
-  "type": ""
+    "id": 1779776673,
+    "name": "geonameid",
+    "prefix": "gn",
+    "description": "The GeoNames identifier of the row the record's gn: properties were read from.",
+    "type": "integer"
 }

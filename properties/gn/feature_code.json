@@ -1,7 +1,7 @@
 {
-  "id": 1779776683,
-  "name": "feature_code",
-  "prefix": "gn",
-  "description": "",
-  "type": ""
+    "id": 1779776683,
+    "name": "feature_code",
+    "prefix": "gn",
+    "description": "The GeoNames feature code of the place, such as PPL for a populated place, PPLX for a section of a populated place or ADM2 for a second-level administrative division.",
+    "type": "string"
 }
